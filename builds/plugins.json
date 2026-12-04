@@ -1,29 +1,5 @@
 [
   {
-    "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
-    "fileSize": 17609,
-    "apiVersion": 4,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "language": "pt-br",
-    "authors": [
-      "Phisher98",
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 7,
-    "internalName": "NetCine",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/NetCine.jar",
-    "description": "NetCine - FHD.",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/NetCine.cs3",
-    "name": "NetCine"
-  },
-  {
     "iconUrl": "https://www.pobreflixtv.club/uploads/set_resources_14/a5bd102ac3b4e1362ac25aed38707f87_favicon.ico",
     "fileSize": 20855,
     "apiVersion": 7,
@@ -66,69 +42,6 @@
     "name": "TopFilmes",
     "description": "TopFilmes - SD e HD.",
     "language": "pt-br"
-  },
-  {
-    "iconUrl": "https://i.imgur.com/tYNiHZN.png",
-    "fileSize": 22370,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "language": "pt-br",
-    "authors": [
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 4,
-    "internalName": "AnimesCloud",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/AnimesCloud.jar",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/AnimesCloud.cs3",
-    "name": "AnimesCloud",
-    "description": "AnimesCloud - FHD."
-  },
-  {
-    "iconUrl": "https://i.imgur.com/Y7gXItF.png",
-    "fileSize": 18950,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "language": "pt-br",
-    "authors": [
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "MegaFlix",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/MegaFlix.jar",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/MegaFlix.cs3",
-    "name": "MegaFlix",
-    "description": "MegaFlix - HD e FHD."
-  },
-  {
-    "iconUrl": "https://ultracine.org/wp-content/uploads/2024/07/cropped-favicon-300x300.png",
-    "fileSize": 17435,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "language": "pt-br",
-    "authors": [
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "UltraCine",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/UltraCine.jar",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/UltraCine.cs3",
-    "name": "UltraCine",
-    "description": "UltraCine - FHD."
   },
   {
     "iconUrl": "https://donghuanosekai.com/wp-content/uploads/2020/09/cropped-icon_dnsk.png",
@@ -193,26 +106,5 @@
     "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/AnimesDigital.cs3",
     "name": "AnimesDigital",
     "description": "AnimesDigital - FHD."
-  },
-  {
-    "iconUrl": "https://overflix.me/assets/img/android-chrome-192x192.png",
-    "fileSize": 21093,
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "language": "pt-br",
-    "authors": [
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 2,
-    "internalName": "OverFlix",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/OverFlix.jar",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/OverFlix.cs3",
-    "name": "OverFlix",
-    "description": "OverFlix - HD+ e FHD."
   }
 ]
