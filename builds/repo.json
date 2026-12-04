@@ -1,0 +1,9 @@
+{
+  "name": "Flap PT-BR",
+  "iconUrl": "",
+  "description": "Repositorio Flap PT-BR (mirror TLS-safe)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/plugins.json"
+  ]
+}
