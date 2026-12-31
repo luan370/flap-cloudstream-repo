@@ -1,28 +1,5 @@
 [
   {
-    "iconUrl": "https://www.pobreflixtv.club/uploads/set_resources_14/a5bd102ac3b4e1362ac25aed38707f87_favicon.ico",
-    "fileSize": 20855,
-    "apiVersion": 7,
-    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
-    "status": 1,
-    "authors": [
-      "saimuelbr"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 7,
-    "internalName": "PobreFlix",
-    "jarUrl": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/PobreFlix.jar",
-    "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/PobreFlix.cs3",
-    "name": "PobreFlix",
-    "description": "PobreFlix - FHD e HD.",
-    "language": "pt-br"
-  },
-  {
     "iconUrl": "https://www.topfilmes.biz/assets/theme/red/favicon/favicon-128.png",
     "fileSize": 13586,
     "apiVersion": 2,
@@ -85,5 +62,48 @@
     "url": "https://raw.githack.com/luan370/flap-cloudstream-repo/main/builds/AnimesDigital.cs3",
     "name": "AnimesDigital",
     "description": "AnimesDigital - FHD."
+  },
+  {
+    "iconUrl": "https://overflix.me/assets/img/android-chrome-192x192.png",
+    "fileSize": 92182,
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+    "status": 1,
+    "language": "pt-br",
+    "authors": [
+      "saimuelbr"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "OverFlix",
+    "jarUrl": "https://raw.githubusercontent.com/luan370/flap-cloudstream-repo/main/builds/OverFlix.jar",
+    "url": "https://raw.githubusercontent.com/luan370/flap-cloudstream-repo/main/builds/OverFlix.cs3",
+    "name": "OverFlix",
+    "description": "OverFlix - HD+ e FHD."
+  },
+  {
+    "iconUrl": "https://animesfhd.org/stremio/logo.png",
+    "fileHash": "sha256-e16bbde7886eb037c3c5fa479d0f025247d7e1be1c7e96c8e67babc1ce15571d",
+    "fileSize": 33686,
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/animesfhd/cloudstream-extensions",
+    "status": 1,
+    "language": "pt-br",
+    "authors": [
+      "animesfhd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 3,
+    "internalName": "AnimesFHD",
+    "url": "https://raw.githubusercontent.com/luan370/flap-cloudstream-repo/main/builds/AnimesFHD.cs3",
+    "name": "AnimesFHD",
+    "description": "Animes legendados e dublados em português (PT-BR) pelo AnimesFHD.",
+    "jarUrl": "https://raw.githubusercontent.com/luan370/flap-cloudstream-repo/main/builds/AnimesFHD.cs3"
   }
 ]
